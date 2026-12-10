@@ -1,0 +1,10 @@
+{
+  "name": "portfolio-oop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YANGLI portfolio rebuilt with object-oriented JavaScript (Hankuk University of Foreign Studies, OOP assignment 2)",
+  "scripts": {
+    "test": "node --test tests/portfolio.test.js",
+    "start": "python3 -m http.server 8899"
+  }
+}
