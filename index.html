@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YANGLI — 포트폴리오</title>
+<meta name="description" content="한국외국어대학교 글로벌캠퍼스에서 프로그래밍을 배우는 YANGLI의 개인 포트폴리오. 기록은 객체로 관리되고 화면은 그 객체에서 만들어진다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fbfaf6'/%3E%3Crect x='6' y='6' width='12' height='12' fill='%230f4a5c'/%3E%3Crect x='14' y='14' width='12' height='12' fill='none' stroke='%230f4a5c' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">YANGLI</a>
+    <nav class="nav">
+      <a href="#about">소개</a>
+      <a href="#work">기록</a>
+      <a href="#skills">기술</a>
+      <a href="#contact">연락</a>
+    </nav>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ===== 히어로 ===== -->
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="meta">
+            <span><i class="dot"></i>한국외국어대학교 글로벌캠퍼스</span>
+            <span><i class="dot"></i>서울 · 용인</span>
+            <span><i class="dot"></i>2026</span>
+          </div>
+          <h1 class="name">YANGLI<span class="kr">양리</span></h1>
+          <p class="lede">
+            배운 것을 직접 만들어 보는 사람입니다. 지금은 <strong>객체지향 프로그래밍</strong>과
+            <strong>웹</strong>을 수업에서 배우고, 배운 내용을 작은 프로그램과 페이지로 옮겨 보며
+            손에 익히는 중입니다.
+          </p>
+        </div>
+
+        <aside class="now">
+          <h2>지금 하는 것</h2>
+          <ol>
+            <li>
+              <span class="idx">01</span>
+              <div>
+                <dt>객체지향 프로그래밍</dt>
+                <dd>클래스 설계와 상속, 캡슐화를 예제로 익히고 과제로 정리합니다.</dd>
+              </div>
+            </li>
+            <li>
+              <span class="idx">02</span>
+              <div>
+                <dt>웹 페이지 직접 만들기</dt>
+                <dd>HTML과 CSS로 구조부터 잡고, GitHub Pages로 배포합니다.</dd>
+              </div>
+            </li>
+            <li>
+              <span class="idx">03</span>
+              <div>
+                <dt>Python 기초 다지기</dt>
+                <dd>자료구조와 알고리즘을 직접 구현하며 학습 노트를 남깁니다.</dd>
+              </div>
+            </li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <hr class="hair">
+
+  <!-- ===== 소개 ===== -->
+  <section id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="sec-label">소개</div>
+        <div class="about-body">
+          <p>
+            안녕하세요. 저는 한국외국어대학교 글로벌캠퍼스에 재학 중인 <span class="mark">YANGLI</span>입니다.
+            전공 수업에서 프로그래밍을 처음 제대로 배우기 시작했고, 코드를 읽는 것보다
+            <span class="mark">직접 돌아가는 것을 만드는 쪽</span>에 더 흥미를 느낍니다.
+          </p>
+          <p>
+            수업 과제를 정리하면서 클래스가 왜 필요한지, 화면이 어떤 순서로 그려지는지 같은
+            기본기를 하나씩 확인해 왔습니다. 아직 부족한 부분이 많지만, 배운 개념을
+            기록으로 남기고 다시 꺼내 쓰는 방식을 좋아합니다.
+          </p>
+          <p>
+            프로그래밍 외에는 짧은 영상 편집과 게임 분석에 시간을 씁니다. 관심 있는 것을
+            오래 들여다보는 편이고, 그 과정을 정리해 두는 습관이 이 페이지의 출발점입니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="hair">
+
+  <!-- ===== 기록 ===== -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-label">기록</div>
+        <p class="sec-intro">수업과 개인 학습에서 만든 것들. 완성된 결과보다 과정에서 무엇을 배웠는지를 기준으로 적었습니다.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="sec-label" aria-hidden="true">찾기</div>
+        <div class="toolbar-body">
+          <div class="search">
+            <label class="sr-only" for="searchInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">기록 검색</label>
+            <input id="searchInput" type="search" placeholder="제목·설명·태그에서 검색" autocomplete="off">
+          </div>
+          <div class="chips" id="tagChips" role="group" aria-label="태그로 가르기"></div>
+          <span class="count" id="resultCount" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <div class="records" id="recordList"></div>
+
+      <form class="add-form" id="recordForm" novalidate>
+        <h3>기록 추가</h3>
+        <p class="hint">입력한 값은 RecordEntry 객체로 만들어지고, 규칙을 통과해야 목록에 들어갑니다.</p>
+        <div class="form-grid">
+          <div class="field">
+            <label for="f-title">제목</label>
+            <input id="f-title" name="title" type="text" placeholder="예: 자바스크립트 미니 게임" required>
+          </div>
+          <div class="field">
+            <label for="f-id">id (영문·숫자·하이픈)</label>
+            <input id="f-id" name="id" type="text" placeholder="예: mini-game" required>
+          </div>
+          <div class="field">
+            <label for="f-kind">종류</label>
+            <select id="f-kind" name="kind">
+              <option value="project">프로젝트</option>
+              <option value="study">학습</option>
+              <option value="video">영상</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-year">연도</label>
+            <input id="f-year" name="year" type="number" min="2000" max="2026" step="1" value="2026">
+          </div>
+          <div class="field wide">
+            <label for="f-summary">설명</label>
+            <textarea id="f-summary" name="summary" placeholder="무엇을 만들었고 무엇을 배웠는지 한두 문장으로" required></textarea>
+          </div>
+          <div class="field wide">
+            <label for="f-tags">태그 (쉼표로 구분, 최대 5개)</label>
+            <input id="f-tags" name="tags" type="text" placeholder="JavaScript, 게임">
+          </div>
+        </div>
+        <div class="form-foot">
+          <button class="btn" type="submit">목록에 추가</button>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <hr class="hair">
+
+  <!-- ===== 기술 ===== -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-label">기술</div>
+        <p class="sec-intro">지금 실제로 써 본 것과, 수업에서 배우는 중인 것을 구분해서 적었습니다.</p>
+      </div>
+      <div class="skill-groups">
+        <div class="sec-label" aria-hidden="true" style="visibility:hidden">기술</div>
+        <dl style="margin:0" id="skillRows"></dl>
+      </div>
+    </div>
+  </section>
+
+  <hr class="hair">
+
+  <!-- ===== 연락 ===== -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-label">연락</div>
+        <p class="sec-intro">새로운 것을 배우거나 함께 만들어 볼 이야기가 있다면 편하게 연락 주세요.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="sec-label" aria-hidden="true" style="visibility:hidden">연락</div>
+        <div class="contact-list">
+          <a href="mailto:yangli124710@gmail.com">
+            <span class="k">이메일</span>
+            <span class="v">yangli124710@gmail.com</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="https://github.com/yangli124710-boop" target="_blank" rel="noopener">
+            <span class="k">GitHub</span>
+            <span class="v">github.com/<span>yangli124710-boop</span></span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <div>
+            <span class="k">위치</span>
+            <span class="v">서울 · 용인, 대한민국</span>
+            <span class="arrow" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="sig">YANGLI</span>
+    <span>© 2026 · 기록은 객체로 관리됩니다 (객체지향 프로그래밍 2차 과제)</span>
+  </div>
+</footer>
+
+<script src="src/domain/ValidationError.js"></script>
+<script src="src/domain/Entry.js"></script>
+<script src="src/domain/RecordEntry.js"></script>
+<script src="src/domain/SkillGroup.js"></script>
+<script src="src/domain/Portfolio.js"></script>
+<script src="src/data/seed.js"></script>
+<script src="src/ui/RecordListView.js"></script>
+<script src="src/ui/SkillsView.js"></script>
+<script src="src/ui/FilterController.js"></script>
+<script src="src/ui/NewRecordForm.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
