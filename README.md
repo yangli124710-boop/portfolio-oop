@@ -2,9 +2,11 @@
 
 한국외국어대학교 글로벌캠퍼스 · 객체지향프로그래밍 2차 과제 · YANGLI (202500114)
 
-- 사이트(실행): https://yangli124710-boop.github.io/portfolio-oop/
+- 소스(제출용 저장소): https://github.com/yangli124710-boop/portfolio-oop
 - 1차 제출물(개선 전): https://github.com/yangli124710-boop/portfolio
-- 개선 전 소스(비교용): 위 1차 저장소의 `index.html` (마크업에 내용이 직접 적힌 원본)
+- 개선 전 소스: 위 1차 저장소의 `index.html` (마크업에 내용이 직접 적힌 원본)
+
+> 외부 모듈·번들러 없이 클래식 `<script>`만 사용하므로, **저장소를 받아 `index.html`을 브라우저로 열기만 해도 바로 실행**됩니다. (`python3 -m http.server`로 열면 더 확실합니다.) 이 저장소에는 GitHub Pages 배포 워크플로(`.github/workflows/pages.yml`)가 포함되어 있고, 저장소 Settings → Pages → Source 를 **GitHub Actions**으로 한 번 지정하면 https://yangli124710-boop.github.io/portfolio-oop/ 에서도 열립니다.
 
 ---
 
@@ -12,7 +14,7 @@
 
 1차 포트폴리오는 HTML 파일 하나(약 16KB)에 소개·기록·기술·연락이 모두 **마크업으로 직접 적혀 있는** 페이지였습니다. 기록 하나를 추가하려면 카드 블록을 복사해 붙여넣고 연도를 손으로 고쳐야 했고, 태그 목록은 화면에 있는 글자를 다시 읽어서 사람이 관리해야 했습니다. 검색이나 필터 기능은 아예 없었습니다.
 
-이번에는 **"기록"과 "기술" 영역의 콘텐츠 관리·표시·탐색**을 골라 객체로 다시 설계했습니다.
+이번에는 **"기록"과 "기술" 영역의 콘텐추 관리·표시·탐색**을 골라 객체로 다시 설계했습니다.
 
 | | 이전 (1차) | 이후 (2차) |
 |---|---|---|
@@ -34,7 +36,7 @@ python3 -m http.server 8899      # 이후 http://localhost:8899/index.html
 node --test tests/portfolio.test.js      # 15 tests, all pass
 ```
 
-사이트는 GitHub Pages에 배포되어 있습니다(`main` 브랜치 push 시 GitHub Actions가 배포). 새 기록을 추가하고 싶으면 `src/data/seed.js`에 항목을 하나 더 넣거나, 화면 아래 "기록 추가" 폼을 사용하면 됩니다. 폼으로 추가한 기록은 새로고침하면 사라집니다(과제 범위를 넘는 저장 기능은 넣지 않았습니다).
+새 기록을 추가하고 싶으면 `src/data/seed.js`에 항목을 하나 더 넣거나, 화면 아래 "기록 추가" 폼을 사용하면 됩니다. 폼으로 추가한 기록은 새로고침하면 사라집니다(과제 범위를 넘는 저장 기능은 넣지 않았습니다).
 
 ## 3. 주요 객체의 책임과 협력
 
@@ -100,7 +102,7 @@ node --test tests/portfolio.test.js      # 15 tests, all pass
 
 ### 5.2 브라우저에서 손으로 확인한 절차
 
-사이트 상단 "기록" 영역에서 확인했습니다. 화면 캡처는 함께 제출한 첨부 파일(evidence_*.png)에 있습니다.
+사이트 상단 "기록" 영역에서 확인했습니다. 화면 캡처는 eclass 제출물에 함께 올린 캡처 파일에 있습니다.
 
 1. **정상**: 처음 화면 — 객체 4건이 카드로 그려지고 "4개 중 4개 표시", 태그 버튼 11개.
 2. **정상(탐색)**: 검색창에 `python` → 1건만 남고 "4개 중 1개 표시".
@@ -136,6 +138,7 @@ src/data/seed.js      포트폴리오 콘텐추(객체로 만들 원본 데이�
 src/ui/               RecordListView, SkillsView, FilterController, NewRecordForm
 src/app.js            조립(composition root): 데이터 → 객체 → 뷰 연결
 tests/portfolio.test.js  도메인 테스트 15개 (node --test)
+.github/workflows/pages.yml  GitHub Pages 배포(활성화 후 자동 배포)
 ```
 
 외부 코드·템플릿은 사용하지 않았습니다(폰트만 Google Fonts CDN). 1차 페이지의 디자인과 문구는 본인이 작성한 것을 그대로 사용했습니다.
